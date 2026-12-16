@@ -105,6 +105,24 @@ export const works: Work[] = [
     width: 1290,
     height: 1299,
   },
+    {
+    title: '馬林糖作品',
+    description: '用心練習馬林糖的擠花與造型，讓每一顆小甜點都充滿可愛與手作溫度。',
+    category: 'meringue',
+    image: '/images/works/23F5520B-3D16-472C-8641-D31464D6F45A.png',
+    alt: '胖蘭烘焙馬林糖手作作品',
+    width: 1290,
+    height: 1299,
+  },
+  {
+    title: '惠爾通糖霜餅乾證書',
+    description: '持續進修烘焙技術，完成惠爾通糖霜餅乾課程，累積專業學習經驗。',
+    category: 'class',
+    image: '/images/works/IMG_6813.jpeg',
+    alt: '惠爾通糖霜餅乾課程證書',
+    width: 1290,
+    height: 1299,
+  },
 ]
 
 export const contact = {
