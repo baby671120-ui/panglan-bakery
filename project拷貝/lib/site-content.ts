@@ -131,7 +131,7 @@ export const contact = {
     '歡迎訂製造型餅乾、節慶禮盒或客製甜點，也歡迎交流烘焙心得。有任何想法，都可以透過以下方式找到胖蘭烘焙。',
   facebook: {
     label: '胖蘭烘焙 Facebook 粉絲專頁',
-    url: 'https://www.facebook.com/',
+    url: 'https://www.facebook.com/share/1CQqbxTLQK/?mibextid=wwXIfr',
   },
   email: 'hello@panglan-bakery.com',
 }
